@@ -14,7 +14,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Tactical_Fitness_Android_Project.zip -d source
+          unzip -q TacticalFitnessAndroid_Project.zip -d source
 
       - uses: actions/setup-java@v4
         with:
